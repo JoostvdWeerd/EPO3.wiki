@@ -1,0 +1,1 @@
+The output module gets information from the Main module. This information includes the property's of the objects, the game state (menu, game, game_over) and possibly sound. It then uses this information to output a signal confirm to the VGA standard.
